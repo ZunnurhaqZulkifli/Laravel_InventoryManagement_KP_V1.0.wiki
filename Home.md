@@ -1,1 +1,0 @@
-Welcome to the Laravel_InventoryManagement_KP_V1.0 wiki!![](https://pbs.twimg.com/media/F1jXT_taMAE9-FF?format=jpg&name=medium)
